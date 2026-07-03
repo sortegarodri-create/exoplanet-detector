@@ -58,3 +58,11 @@ Se comenzó la preparación de un conjunto de curvas de luz reales, organizándo
 ## Refactorización del preprocesamiento
 
 Durante esta fase, el código desarrollado inicialmente en los notebooks se reorganizó en módulos reutilizables dentro de `src/preprocessing`. Se implementaron funciones para buscar, descargar, limpiar y normalizar curvas de luz, separando la lógica del proyecto de la experimentación y mejorando la organización, reutilización y mantenibilidad del código.
+
+### Funciones implementadas
+
+- `search()`: busca curvas de luz mediante el nombre del objetivo.
+- `download_lc()`: descarga las curvas encontradas.
+- `delete_nan_values()`: elimina observaciones con valores inválidos.
+- `normalize_data()`: normaliza las curvas de luz.
+- `show_curve()`: representa gráficamente las curvas.
