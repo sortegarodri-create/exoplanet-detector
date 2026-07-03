@@ -50,3 +50,7 @@ Se inició la limpieza de las curvas de luz utilizando las herramientas proporci
 ## Normalización de curvas de luz
 
 Se normalizaron las curvas de luz para trabajar con una escala común, permitiendo comparar observaciones de diferentes estrellas sin que el brillo absoluto influyera en el análisis.
+
+## Organización del dataset
+
+Se comenzó la preparación de un conjunto de curvas de luz reales, organizándolas de forma estructurada para facilitar las siguientes fases del proyecto, como el preprocesamiento y el entrenamiento de modelos.
