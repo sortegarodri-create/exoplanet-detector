@@ -54,3 +54,7 @@ Se normalizaron las curvas de luz para trabajar con una escala común, permitien
 ## Organización del dataset
 
 Se comenzó la preparación de un conjunto de curvas de luz reales, organizándolas de forma estructurada para facilitar las siguientes fases del proyecto, como el preprocesamiento y el entrenamiento de modelos.git 
+
+## Refactorización del preprocesamiento
+
+Durante esta fase, el código desarrollado inicialmente en los notebooks se reorganizó en módulos reutilizables dentro de `src/preprocessing`. Se implementaron funciones para buscar, descargar, limpiar y normalizar curvas de luz, separando la lógica del proyecto de la experimentación y mejorando la organización, reutilización y mantenibilidad del código.
