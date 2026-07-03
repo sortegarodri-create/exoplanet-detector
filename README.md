@@ -38,3 +38,7 @@ Curvas de luz obtenidas por la misión **Kepler** de la NASA mediante la librer�
 ## Primer contacto con los datos
 
 En esta fase se han descargado y explorado las primeras curvas de luz reales de la misión Kepler utilizando la librería Lightkurve. El objetivo ha sido comprender la estructura de los datos antes de comenzar cualquier proceso de limpieza o modelado.
+
+## Exploración del objeto LightCurve
+
+Se analizó la estructura interna del objeto `LightCurve` para comprender qué información almacena y qué operaciones permite realizar antes de comenzar el preprocesamiento de las curvas de luz.
