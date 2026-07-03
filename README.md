@@ -46,3 +46,7 @@ Se analizó la estructura interna del objeto `LightCurve` para comprender qué i
 ## Preprocesamiento inicial
 
 Se inició la limpieza de las curvas de luz utilizando las herramientas proporcionadas por `LightCurve`. No se encontraron valores NaN (usando np.isnan), por lo que no hizo falta eliminar ningún valor en este punto.
+
+## Normalización de curvas de luz
+
+Se normalizaron las curvas de luz para trabajar con una escala común, permitiendo comparar observaciones de diferentes estrellas sin que el brillo absoluto influyera en el análisis.
