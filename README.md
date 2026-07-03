@@ -53,4 +53,4 @@ Se normalizaron las curvas de luz para trabajar con una escala común, permitien
 
 ## Organización del dataset
 
-Se comenzó la preparación de un conjunto de curvas de luz reales, organizándolas de forma estructurada para facilitar las siguientes fases del proyecto, como el preprocesamiento y el entrenamiento de modelos.
+Se comenzó la preparación de un conjunto de curvas de luz reales, organizándolas de forma estructurada para facilitar las siguientes fases del proyecto, como el preprocesamiento y el entrenamiento de modelos.git 
