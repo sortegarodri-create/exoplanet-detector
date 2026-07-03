@@ -42,3 +42,7 @@ En esta fase se han descargado y explorado las primeras curvas de luz reales de 
 ## Exploración del objeto LightCurve
 
 Se analizó la estructura interna del objeto `LightCurve` para comprender qué información almacena y qué operaciones permite realizar antes de comenzar el preprocesamiento de las curvas de luz.
+
+## Preprocesamiento inicial
+
+Se inició la limpieza de las curvas de luz utilizando las herramientas proporcionadas por `LightCurve`. No se encontraron valores NaN (usando np.isnan), por lo que no hizo falta eliminar ningún valor en este punto.
