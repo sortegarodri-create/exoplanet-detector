@@ -11,10 +11,10 @@ import numpy as np
 #DELETE NAN VALUES ------------
 #####################################
 #la primera función va a ser para eliminar los valores nulos q influirían en la curva de luz en caso de que los haya
-def delete_NaN_values(lc_dict: dict):
+def delete_nan_values(lc_dict: dict):
     for target in lc_dict.keys():
         t_nan = np.isnan(lc_dict[target].time.value).sum()
-        f_nan = np.sum(lc_dict[id].flux.mask)
+        f_nan = np.sum(lc_dict[target].flux.mask)
         if t_nan != 0 or f_nan != 0:
             #lo renombro en el mismo, pq en caso de q no haya NaN no se elimina y no se entra aquí
             lc_dict[target] = lc_dict[target].remove_nans()
@@ -41,10 +41,10 @@ def show_curve(lc_dict: dict):
 #################################
 #una función que solamente con el nombre de la estrella, ya la busca 
 
-def search(lc_names: list, author = 'Kepler'):
+def search(lc_names: list):
     search_dict = {}
     for n in lc_names:
-        lc_n = lk.search_lightcurve(n, author= author)
+        lc_n = lk.search_lightcurve(n)
         search_dict[n] = lc_n
     return search_dict
 
