@@ -1,7 +1,6 @@
 """
-    Voy a coger las funcionalidades del notebook *01_download_data.ipynb* y convertirlas en funciones
-    para que el código sea más reutilizable y se separen mejor las responsabilidades.
-    En otras palabras, voy a refactorizar el código.
+    Aquí se encuentran las funciones necesarias para el preprocesamiento.
+    Luego, cuando queramos utilizarlas simplemente se importa este script y se llaman, permitiendo la reutilización.
 """
 #IMPORTAR LIBRERÍAS -----------
 import lightkurve as lk
@@ -28,31 +27,5 @@ def normalize_data(lc_dict: dict):
     for target in lc_dict.keys():
         lc_dict[target] = lc_dict[target].normalize()
     return lc_dict
-#################################
-#REPRESENTAR --------------------
-##################################
-def show_curve(lc_dict: dict):
-    for target in lc_dict.keys():
-        lc_dict[target].plot()
-    
 
-################################
-#SEARCH
-#################################
-#una función que solamente con el nombre de la estrella, ya la busca 
 
-def search(lc_names: list):
-    search_dict = {}
-    for n in lc_names:
-        lc_n = lk.search_lightcurve(n)
-        search_dict[n] = lc_n
-    return search_dict
-
-##########################
-#DOWNLOAD_LC
-#################################
-
-def download_lc(lc_dict : dict):
-    for target in lc_dict.keys():
-        lc_dict[target] = lc_dict[target].download()
-    return lc_dict
