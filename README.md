@@ -66,3 +66,7 @@ Durante esta fase, el código desarrollado inicialmente en los notebooks se reor
 - `delete_nan_values()`: elimina observaciones con valores inválidos.
 - `normalize_data()`: normaliza las curvas de luz.
 - `show_curve()`: representa gráficamente las curvas.
+
+## Arquitectura del proyecto
+
+Se reorganizó el código siguiendo el principio de separación de responsabilidades. La adquisición de datos, el preprocesamiento y la visualización se distribuyeron en módulos independientes dentro de `src`, mejorando la modularidad, la reutilización y el mantenimiento del proyecto.
